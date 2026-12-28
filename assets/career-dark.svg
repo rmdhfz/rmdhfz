@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 432" width="1000" height="432" role="img"><title>Career from Software Engineer in 2018 to IT Development Team Lead in 2026</title><style>@keyframes flow{to{stroke-dashoffset:-24}}@keyframes pulse{50%{opacity:.35}}.flow{stroke-dasharray:6 6;animation:flow 1.6s linear infinite}.pulse{animation:pulse 3.2s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.flow,.pulse{animation:none}}</style>
+<text x="0" y="30" fill="#F0F6FC" font-size="25" font-weight="800" text-anchor="start" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" letter-spacing="-0.4">CAREER CHRONICLE</text>
+<text x="1000" y="28" fill="#58A6FF" font-size="12.5" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" >2018 → NOW</text>
+<line x1="0" y1="46" x2="1000" y2="46" stroke="#30363D" stroke-width="1" />
+<path d="M0 264 L78 256 C162.5 256 162.5 229 247 229 C331.5 229 331.5 202 416 202 C500.5 202 500.5 175 585 175 C669.5 175 669.5 148 754 148 C838.5 148 838.5 121 923 121" transform="translate(0 32)" fill="none" stroke="#4B525C" stroke-width="2" opacity="0.27"/>
+<path d="M0 264 L78 256 C162.5 256 162.5 229 247 229 C331.5 229 331.5 202 416 202 C500.5 202 500.5 175 585 175 C669.5 175 669.5 148 754 148 C838.5 148 838.5 121 923 121" transform="translate(0 24)" fill="none" stroke="#626973" stroke-width="2" opacity="0.39"/>
+<path d="M0 264 L78 256 C162.5 256 162.5 229 247 229 C331.5 229 331.5 202 416 202 C500.5 202 500.5 175 585 175 C669.5 175 669.5 148 754 148 C838.5 148 838.5 121 923 121" transform="translate(0 16)" fill="none" stroke="#7D848E" stroke-width="2" opacity="0.51"/>
+<path d="M0 264 L78 256 C162.5 256 162.5 229 247 229 C331.5 229 331.5 202 416 202 C500.5 202 500.5 175 585 175 C669.5 175 669.5 148 754 148 C838.5 148 838.5 121 923 121" transform="translate(0 8)" fill="none" stroke="#A1A7B0" stroke-width="2" opacity="0.63"/>
+<path d="M0 264 L78 256 C162.5 256 162.5 229 247 229 C331.5 229 331.5 202 416 202 C500.5 202 500.5 175 585 175 C669.5 175 669.5 148 754 148 C838.5 148 838.5 121 923 121" fill="none" stroke="#58A6FF" stroke-width="4"/>
+<circle cx="78" cy="256" r="7" fill="#151B23" stroke="#58A6FF" stroke-width="2.5"/>
+<text x="78" y="214" fill="#F0F6FC" font-size="14" font-weight="700" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Software Engineer</text>
+<text x="78" y="233" fill="#9198A1" font-size="12" font-weight="400" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" >Sep 2018</text>
+<text x="78" y="318" fill="#C9D1D9" font-size="12.5" font-weight="400" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Internal systems,</text>
+<text x="78" y="335" fill="#C9D1D9" font-size="12.5" font-weight="400" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >payment gateways</text>
+<circle cx="247" cy="229" r="7" fill="#151B23" stroke="#58A6FF" stroke-width="2.5"/>
+<text x="247" y="187" fill="#F0F6FC" font-size="14" font-weight="700" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Senior Software Eng.</text>
+<text x="247" y="206" fill="#9198A1" font-size="12" font-weight="400" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" >Apr 2021</text>
+<text x="247" y="291" fill="#C9D1D9" font-size="12.5" font-weight="400" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Built and launched</text>
+<text x="247" y="308" fill="#C9D1D9" font-size="12.5" font-weight="400" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Dukodu (FTTH)</text>
+<circle cx="416" cy="202" r="7" fill="#151B23" stroke="#58A6FF" stroke-width="2.5"/>
+<text x="416" y="160" fill="#F0F6FC" font-size="14" font-weight="700" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Lead Software Eng.</text>
+<text x="416" y="179" fill="#9198A1" font-size="12" font-weight="400" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" >Mar 2022</text>
+<text x="416" y="264" fill="#C9D1D9" font-size="12.5" font-weight="400" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Coding standards,</text>
+<text x="416" y="281" fill="#C9D1D9" font-size="12.5" font-weight="400" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >CI/CD pipelines</text>
+<circle cx="585" cy="175" r="7" fill="#151B23" stroke="#58A6FF" stroke-width="2.5"/>
+<text x="585" y="133" fill="#F0F6FC" font-size="14" font-weight="700" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >IT Supervisor</text>
+<text x="585" y="152" fill="#9198A1" font-size="12" font-weight="400" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" >Feb 2023</text>
+<text x="585" y="237" fill="#C9D1D9" font-size="12.5" font-weight="400" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Servers, networks,</text>
+<text x="585" y="254" fill="#C9D1D9" font-size="12.5" font-weight="400" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >mentoring</text>
+<circle cx="754" cy="148" r="7" fill="#151B23" stroke="#58A6FF" stroke-width="2.5"/>
+<text x="754" y="106" fill="#F0F6FC" font-size="14" font-weight="700" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >IT Dev. Manager</text>
+<text x="754" y="125" fill="#9198A1" font-size="12" font-weight="400" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" >Aug 2025</text>
+<text x="754" y="210" fill="#C9D1D9" font-size="12.5" font-weight="400" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Scaling, database</text>
+<text x="754" y="227" fill="#C9D1D9" font-size="12.5" font-weight="400" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >replication, WAF</text>
+<circle cx="923" cy="121" r="9" fill="#58A6FF" stroke="#58A6FF" stroke-width="2.5"/>
+<text x="923" y="79" fill="#58A6FF" font-size="14" font-weight="700" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >IT Dev. Team Lead</text>
+<text x="923" y="98" fill="#9198A1" font-size="12" font-weight="400" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" >Aug 2026</text>
+<text x="923" y="183" fill="#C9D1D9" font-size="12.5" font-weight="400" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >ACS, NestJS APIs,</text>
+<text x="923" y="200" fill="#C9D1D9" font-size="12.5" font-weight="400" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >GCP, ArgoCD</text>
+<rect x="0" y="368" width="826" height="28" rx="6" fill="#21262D" stroke="none" stroke-width="1.2" />
+<text x="14" y="387" fill="#C9D1D9" font-size="12.5" font-weight="600" text-anchor="start" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >PT Trans Hybrid Communication · 2018–2026 · 4 promotions</text>
+<rect x="834" y="368" width="166" height="28" rx="6" fill="#132A45" stroke="#58A6FF" stroke-width="1.2" />
+<text x="917" y="387" fill="#58A6FF" font-size="12.5" font-weight="700" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >INET · 2026–now</text>
+<text x="0" y="420" fill="#9198A1" font-size="12.5" font-weight="400" text-anchor="start" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Moved to INET after it acquired Trans Hybrid. Also: IT Security Specialist at Tokocrypto (Jan–Jun 2022).</text>
+</svg>

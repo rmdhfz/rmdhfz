@@ -1,110 +1,145 @@
 <div align="center">
-  <h1>Hi there, I'm Hafiz Ramadhan! 👋</h1>
-
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=IT+Development+Team+Lead;Golang+Backend+Engineer;Cyber+Security+Enthusiast" alt="Typing SVG" />
-  </a>
-  <br/>
-
-  <p>
-    <a href="https://rmdhfz.github.io" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-rmdhfz.github.io-000000?style=for-the-badge&logo=Web&logoColor=white" alt="Portfolio" />
-    </a>
-    <a href="https://linkedin.com/in/hfzrmd" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-hfzrmd-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:hfzrmd@gmail.com" target="_blank">
-      <img src="https://img.shields.io/badge/Email-hfzrmd%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-  </p>
+  <a href="https://rmdhfz.github.io"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <img src="./assets/hero-light.svg" alt="Hafiz Ramadhan, IT Development Team Lead. 8+ years of experience, 20,000+ Dukodu customers, a team of 6, 6 certifications." width="100%">
+  </picture></a>
 </div>
 
----
-
-### 👨‍💻 About Me
-
-With **8+ years of experience** in the telecommunications & Internet Service Provider industry, I specialize in designing large-scale backend systems, hardening infrastructure security, and leading engineering teams end-to-end — from architecture to production.
-
-- 🔭 Currently **IT Development Team Lead** at **PT Sinergi Inti Andalan Prima Tbk (Sinergy Networks)**, and **IT Development Manager** at **PT Trans Hybrid Communication**.
-- ⚙️ Primary stack: **Go (Echo v4) · MySQL · sqlx · Clean Architecture**.
-- 🔐 Hands-on with infrastructure security: WAF hardening, vulnerability monitoring, and the MITRE ATT&CK framework.
-- 🌱 Continuously exploring cloud-native architecture, DevSecOps, and Kubernetes-based platform engineering.
-- 👯 Mentor junior developers and build internal learning materials to grow engineering teams.
-- 💬 Ask me about **Go, Microservices, System Architecture, Database Tuning, or Cyber Security**.
-- 📫 Reach me at **[hfzrmd@gmail.com](mailto:hfzrmd@gmail.com)**
-
----
-
-### 🛠️ Tech Stack & Skills
-
-**Languages & Frameworks**
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Nest.js](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-
-**Databases**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Google Cloud SQL](https://img.shields.io/badge/Cloud_SQL-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-
-**Infrastructure & Cloud**
-
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=flat-square&logo=docker&logoColor=white)
-![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-**Security & Monitoring**
-
-![Cloudflare](https://img.shields.io/badge/Cloudflare_WAF-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![Wazuh](https://img.shields.io/badge/Wazuh-3AB2E8?style=flat-square)
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-CC0000?style=flat-square)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![OpenVPN](https://img.shields.io/badge/VPN-000000?style=flat-square&logo=openvpn&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
----
-
-### 📊 GitHub Stats
+<br/>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rmdhfz&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rmdhfz&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <a href="https://rmdhfz.github.io"><img src="https://img.shields.io/badge/Portfolio-27272A?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" height="22"></a>
+  &nbsp;
+  <a href="https://linkedin.com/in/hfzrmd"><img src="https://img.shields.io/badge/LinkedIn-27272A?style=flat-square" alt="LinkedIn" height="22"></a>
+  &nbsp;
+  <a href="mailto:hfzrmd@gmail.com"><img src="https://img.shields.io/badge/Email-27272A?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" height="22"></a>
+  &nbsp;
+  <a href="https://github.com/rmdhfz"><img src="https://img.shields.io/github/followers/rmdhfz?style=flat-square&label=Follow&color=1D5FD6&logo=github" alt="Follow rmdhfz" height="22"></a>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=rmdhfz&label=Views&color=27272A&style=flat-square" alt="Profile views" height="22">
 </div>
 
+<br/>
+
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=rmdhfz&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/career-dark.svg">
+    <img src="./assets/career-light.svg" alt="Career: Software Engineer (2018), Senior Software Engineer (2021), Lead Software Engineer (2022), IT Supervisor (2023), IT Development Manager (2025), IT Development Team Lead (2026)" width="100%">
+  </picture>
 </div>
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+    <img src="./assets/stack-light.svg" alt="Technologies grouped by backend, database, cloud and DevOps, security, and integration" width="100%">
+  </picture>
+</div>
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/impact-dark.svg">
+    <img src="./assets/impact-light.svg" alt="Systems built for internet providers, ports, and data centers, with the result of each" width="100%">
+  </picture>
+</div>
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials-dark.svg">
+    <img src="./assets/credentials-light.svg" alt="Years per role, certifications, education, and registered copyrights" width="100%">
+  </picture>
+</div>
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-dark.svg">
+    <img src="./assets/pipeline-light.svg" alt="Dukodu auto provisioning: user, WAF, Dukodu, OLT, ONT" width="100%">
+  </picture>
+</div>
+
+<br/>
 
 ---
 
-### 🐍 GitHub Contribution
+## STACK
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Go-27272A?style=flat-square&logo=go&logoColor=00ADD8" alt="Go" height="22">
+<img src="https://img.shields.io/badge/NestJS-27272A?style=flat-square&logo=nestjs&logoColor=E0234E" alt="NestJS" height="22">
+<img src="https://img.shields.io/badge/PHP-27272A?style=flat-square&logo=php&logoColor=777BB4" alt="PHP" height="22">
+<img src="https://img.shields.io/badge/Laravel-27272A?style=flat-square&logo=laravel&logoColor=FF2D20" alt="Laravel" height="22">
+<img src="https://img.shields.io/badge/CodeIgniter-27272A?style=flat-square&logo=codeigniter&logoColor=EF4223" alt="CodeIgniter" height="22">
+<img src="https://img.shields.io/badge/JavaScript-27272A?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" height="22">
+<img src="https://img.shields.io/badge/PostgreSQL-27272A?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" height="22">
+<img src="https://img.shields.io/badge/MySQL-27272A?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" height="22">
+<img src="https://img.shields.io/badge/MongoDB-27272A?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" height="22">
+<img src="https://img.shields.io/badge/Google%20Cloud-27272A?style=flat-square&logo=googlecloud&logoColor=4285F4" alt="Google Cloud" height="22">
+<img src="https://img.shields.io/badge/Docker-27272A?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" height="22">
+<img src="https://img.shields.io/badge/Kubernetes-27272A?style=flat-square&logo=kubernetes&logoColor=326CE5" alt="Kubernetes" height="22">
+<img src="https://img.shields.io/badge/ArgoCD-27272A?style=flat-square&logo=argo&logoColor=EF7B4D" alt="ArgoCD" height="22">
+<img src="https://img.shields.io/badge/GitHub%20Actions-27272A?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" height="22">
+<img src="https://img.shields.io/badge/Proxmox-27272A?style=flat-square&logo=proxmox&logoColor=E57000" alt="Proxmox" height="22">
+<img src="https://img.shields.io/badge/Wazuh-27272A?style=flat-square" alt="Wazuh" height="22">
+<img src="https://img.shields.io/badge/Burp%20Suite-27272A?style=flat-square&logo=burpsuite&logoColor=FF6633" alt="Burp Suite" height="22">
+<img src="https://img.shields.io/badge/Metasploit-27272A?style=flat-square&logo=metasploit&logoColor=2596CD" alt="Metasploit" height="22">
+<img src="https://img.shields.io/badge/Odoo-27272A?style=flat-square&logo=odoo&logoColor=A24689" alt="Odoo" height="22">
+
+</div>
+
+<br/>
+
+<details open>
+<summary><strong>Selected projects</strong></summary>
+
+| Project | What it does | My role | Built with |
+| :-- | :-- | :-- | :-- |
+| **[Dukodu](https://dukodu.id)**<br><sub>PT Trans Hybrid Communication</sub> | Runs a fiber-to-the-home internet business: plans, device activation and monitoring, invoices. 20,000+ customers. | Built most of the early system; now review pull requests for a team of 6 | CodeIgniter, MySQL |
+| **[Port Management System](https://inaportnet.adhigunaputera.id)**<br><sub>PT Insan Multi Kreasindo (freelance)</sub> | Handles vessel requests, work orders, and invoices, and sends validated data to INAPORTNET. | Project manager and sole developer | CodeIgniter, MySQL |
+| **SIDI DCMS**<br><sub>Internal system, in development</sub> | Manages data center visits, restricted zones, goods, and racks. | Sole developer | Next.js, Go, PostgreSQL |
+| **Auto Configuration Server**<br><sub>Internal system, in development</sub> | Manages modems and routers from 6 vendors over TR-069/CWMP. | Built the ACS server and vendor support | Vue.js, Go, MySQL |
+| **[WA CRM](https://wa-crm.buitenzorg.dev)** | One WhatsApp inbox for a customer service team, with tickets and a REST API (beta). | | Vue.js, Go, MySQL |
+| **[Radar Loker Indonesia](https://job-radar.buitenzorg.dev)** | Shows job openings from official career sites on a 3D map. | | Next.js |
+| **[Kampung Budaya Sindang Barang](https://kampung-budaya.buitenzorg.dev)** | Website for a traditional Sundanese village in Bogor. | | Next.js |
+
+</details>
+
+<details>
+<summary><strong>Certifications and copyrights</strong></summary>
+
+| Certification | Issuer | ID |
+| :-- | :-- | :-- |
+| Certified Ethical Hacker (CEH) | EC-Council | ECC3281576049 |
+| Software Developer (Pengembang Perangkat Lunak) | BNSP | TIK1426005242023 |
+| Certified Red Team Analyst (CRTA) | CyberWarFare Labs | CRTA-2011413 |
+| Certified AppSec Practitioner (CAP) | The SecOps Group | 6854704 |
+| Certified Network Security Practitioner (CNSP) | The SecOps Group | 7149688 |
+| APIsec Certified Practitioner (ACP) | APIsec University | |
+
+| Registered copyright | Number |
+| :-- | :-- |
+| ERP Information System for Fiber to the Home (FTTH) | EC00202183387 |
+| Smart Processing Audio Learning | EC00202187008 |
+
+</details>
+
+<details>
+<summary><strong>Contribution graph</strong></summary>
+
+<br/>
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rmdhfz/rmdhfz/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rmdhfz/rmdhfz/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/rmdhfz/rmdhfz/output/github-contribution-grid-snake.svg">
+    <img src="https://raw.githubusercontent.com/rmdhfz/rmdhfz/output/github-contribution-grid-snake.svg" alt="Snake animation over the GitHub contribution graph" width="100%">
   </picture>
 </div>
 
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=rmdhfz&color=58A6FF&style=flat-square&label=PROFILE+VIEWS" alt="Visitor Count" />
-</div>
+</details>

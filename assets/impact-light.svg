@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 362" width="1000" height="362" role="img"><title>Industries served, systems built, and results</title><style>@keyframes flow{to{stroke-dashoffset:-24}}@keyframes pulse{50%{opacity:.35}}.flow{stroke-dasharray:6 6;animation:flow 1.6s linear infinite}.pulse{animation:pulse 3.2s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.flow,.pulse{animation:none}}</style>
+<text x="0" y="30" fill="#0D1117" font-size="25" font-weight="800" text-anchor="start" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" letter-spacing="-0.4">IMPACT LEDGER</text>
+<text x="1000" y="28" fill="#1D5FD6" font-size="12.5" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" >INDUSTRY → SYSTEM → RESULT</text>
+<line x1="0" y1="46" x2="1000" y2="46" stroke="#D1D9E0" stroke-width="1" />
+<path d="M268 124 C330 124 340 100 402 100" fill="none" stroke="#1D5FD6" stroke-width="26" opacity="0.38"/>
+<path d="M598 100 H704" fill="none" stroke="#1D5FD6" stroke-width="26" opacity="0.38"/>
+<path d="M268 150 C330 150 340 174 402 174" fill="none" stroke="#59636E" stroke-width="26" opacity="0.24"/>
+<path d="M598 174 H704" fill="none" stroke="#59636E" stroke-width="26" opacity="0.24"/>
+<path d="M268 248 C330 248 340 248 402 248" fill="none" stroke="#59636E" stroke-width="26" opacity="0.24"/>
+<path d="M598 248 H704" fill="none" stroke="#59636E" stroke-width="26" opacity="0.24"/>
+<path d="M268 322 C330 322 340 322 402 322" fill="none" stroke="#59636E" stroke-width="26" opacity="0.24"/>
+<path d="M598 322 H704" fill="none" stroke="#59636E" stroke-width="26" opacity="0.24"/>
+<rect x="260" y="110" width="8" height="54" rx="2" fill="#1D5FD6" stroke="none" stroke-width="1.2" />
+<text x="246" y="135" fill="#0D1117" font-size="16" font-weight="700" text-anchor="end" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Internet providers</text>
+<text x="246" y="154" fill="#59636E" font-size="12.5" font-weight="400" text-anchor="end" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Trans Hybrid · INET</text>
+<rect x="260" y="233" width="8" height="30" rx="2" fill="#59636E" stroke="none" stroke-width="1.2" />
+<text x="246" y="246" fill="#0D1117" font-size="16" font-weight="700" text-anchor="end" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Ports</text>
+<text x="246" y="265" fill="#59636E" font-size="12.5" font-weight="400" text-anchor="end" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Adhi Guna Putera · Satya Amerta</text>
+<rect x="260" y="307" width="8" height="30" rx="2" fill="#59636E" stroke="none" stroke-width="1.2" />
+<text x="246" y="320" fill="#0D1117" font-size="16" font-weight="700" text-anchor="end" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Data centers</text>
+<text x="246" y="339" fill="#59636E" font-size="12.5" font-weight="400" text-anchor="end" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Sinergi Inti Data Indonesia</text>
+<rect x="402" y="73" width="196" height="54" rx="8" fill="#E3EEFF" stroke="#1D5FD6" stroke-width="1.2" />
+<text x="500" y="98" fill="#0D1117" font-size="15" font-weight="700" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Dukodu</text>
+<text x="500" y="116" fill="#59636E" font-size="12" font-weight="400" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >FTTH operations</text>
+<rect x="402" y="147" width="196" height="54" rx="8" fill="#F6F8FA" stroke="#D1D9E0" stroke-width="1.2" />
+<text x="500" y="172" fill="#0D1117" font-size="15" font-weight="700" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Auto Config. Server</text>
+<text x="500" y="190" fill="#59636E" font-size="12" font-weight="400" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >TR-069 · in development</text>
+<rect x="402" y="221" width="196" height="54" rx="8" fill="#F6F8FA" stroke="#D1D9E0" stroke-width="1.2" />
+<text x="500" y="246" fill="#0D1117" font-size="15" font-weight="700" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Port Management</text>
+<text x="500" y="264" fill="#59636E" font-size="12" font-weight="400" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >INAPORTNET</text>
+<rect x="402" y="295" width="196" height="54" rx="8" fill="#F6F8FA" stroke="#D1D9E0" stroke-width="1.2" />
+<text x="500" y="320" fill="#0D1117" font-size="15" font-weight="700" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >SIDI DCMS</text>
+<text x="500" y="338" fill="#59636E" font-size="12" font-weight="400" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >in development</text>
+<rect x="704" y="85" width="8" height="30" rx="2" fill="#1D5FD6" stroke="none" stroke-width="1.2" />
+<text x="726" y="98" fill="#1D5FD6" font-size="17" font-weight="800" text-anchor="start" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >20,000+ customers</text>
+<text x="726" y="117" fill="#59636E" font-size="12.5" font-weight="400" text-anchor="start" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >plans, devices, and invoices in one portal</text>
+<rect x="704" y="159" width="8" height="30" rx="2" fill="#59636E" stroke="none" stroke-width="1.2" />
+<text x="726" y="172" fill="#0D1117" font-size="17" font-weight="800" text-anchor="start" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >6 vendors, 1 server</text>
+<text x="726" y="191" fill="#59636E" font-size="12.5" font-weight="400" text-anchor="start" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >modems and routers managed centrally</text>
+<rect x="704" y="233" width="8" height="30" rx="2" fill="#59636E" stroke="none" stroke-width="1.2" />
+<text x="726" y="246" fill="#0D1117" font-size="17" font-weight="800" text-anchor="start" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >2 port companies</text>
+<text x="726" y="265" fill="#59636E" font-size="12.5" font-weight="400" text-anchor="start" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >validated data sent to INAPORTNET</text>
+<rect x="704" y="307" width="8" height="30" rx="2" fill="#59636E" stroke="none" stroke-width="1.2" />
+<text x="726" y="320" fill="#0D1117" font-size="17" font-weight="800" text-anchor="start" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >1 audit trail</text>
+<text x="726" y="339" fill="#59636E" font-size="12.5" font-weight="400" text-anchor="start" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >visits, goods, racks, and NOC approval</text>
+</svg>

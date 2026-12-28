@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 272" width="1000" height="272" role="img"><title>Dukodu auto provisioning flow from user to customer device</title><style>@keyframes flow{to{stroke-dashoffset:-24}}@keyframes pulse{50%{opacity:.35}}.flow{stroke-dasharray:6 6;animation:flow 1.6s linear infinite}.pulse{animation:pulse 3.2s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.flow,.pulse{animation:none}}</style>
+<text x="0" y="30" fill="#0D1117" font-size="25" font-weight="800" text-anchor="start" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" letter-spacing="-0.4">FTTH AUTO PROVISIONING</text>
+<text x="1000" y="28" fill="#1D5FD6" font-size="12.5" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" >HOW DUKODU REACHES A CUSTOMER&#x27;S HOME</text>
+<line x1="0" y1="46" x2="1000" y2="46" stroke="#D1D9E0" stroke-width="1" />
+<line x1="126" y1="112" x2="251" y2="112" stroke="#1D5FD6" stroke-width="2" class="flow"/>
+<path d="M249 106 L259 112 L249 118" fill="none" stroke="#1D5FD6" stroke-width="2"/>
+<line x1="331" y1="112" x2="456" y2="112" stroke="#1D5FD6" stroke-width="2" class="flow"/>
+<path d="M454 106 L464 112 L454 118" fill="none" stroke="#1D5FD6" stroke-width="2"/>
+<line x1="536" y1="112" x2="661" y2="112" stroke="#1D5FD6" stroke-width="2" class="flow"/>
+<path d="M659 106 L669 112 L659 118" fill="none" stroke="#1D5FD6" stroke-width="2"/>
+<line x1="741" y1="112" x2="866" y2="112" stroke="#1D5FD6" stroke-width="2" class="flow"/>
+<path d="M864 106 L874 112 L864 118" fill="none" stroke="#1D5FD6" stroke-width="2"/>
+<circle cx="90" cy="112" r="32" fill="#F6F8FA" stroke="#7D8590" stroke-width="1.4"/>
+<text x="90" y="118" fill="#30363D" font-size="16" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" >01</text>
+<text x="90" y="170" fill="#0D1117" font-size="16" font-weight="700" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >User</text>
+<text x="90" y="189" fill="#59636E" font-size="12.5" font-weight="400" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >staff or customer</text>
+<circle cx="295" cy="112" r="32" fill="#F6F8FA" stroke="#7D8590" stroke-width="1.4"/>
+<text x="295" y="118" fill="#30363D" font-size="16" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" >02</text>
+<text x="295" y="170" fill="#0D1117" font-size="16" font-weight="700" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >WAF</text>
+<text x="295" y="189" fill="#59636E" font-size="12.5" font-weight="400" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >filters access</text>
+<circle cx="500" cy="112" r="32" fill="#E3EEFF" stroke="#1D5FD6" stroke-width="2.4"/>
+<text x="500" y="118" fill="#1D5FD6" font-size="16" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" >03</text>
+<text x="500" y="170" fill="#1D5FD6" font-size="16" font-weight="700" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Dukodu</text>
+<text x="500" y="189" fill="#59636E" font-size="12.5" font-weight="400" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >sends configuration</text>
+<circle cx="705" cy="112" r="32" fill="#F6F8FA" stroke="#7D8590" stroke-width="1.4"/>
+<text x="705" y="118" fill="#30363D" font-size="16" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" >04</text>
+<text x="705" y="170" fill="#0D1117" font-size="16" font-weight="700" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >OLT</text>
+<text x="705" y="189" fill="#59636E" font-size="12.5" font-weight="400" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >central device</text>
+<circle cx="910" cy="112" r="32" fill="#F6F8FA" stroke="#7D8590" stroke-width="1.4"/>
+<text x="910" y="118" fill="#30363D" font-size="16" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" >05</text>
+<text x="910" y="170" fill="#0D1117" font-size="16" font-weight="700" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >ONT</text>
+<text x="910" y="189" fill="#59636E" font-size="12.5" font-weight="400" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >customer&#x27;s home</text>
+<path d="M500 200 V224" stroke="#7D8590" stroke-dasharray="4 4"/>
+<rect x="300" y="224" width="400" height="36" rx="8" fill="#F6F8FA" stroke="#D1D9E0" stroke-width="1.2" />
+<text x="500" y="247" fill="#30363D" font-size="13" font-weight="600" text-anchor="middle" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >MySQL master → replica   ·   Midtrans   ·   Qontak</text>
+</svg>
