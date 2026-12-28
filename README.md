@@ -1,7 +1,7 @@
 <div align="center">
   <a href="https://rmdhfz.github.io"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <img src="./assets/hero-light.svg" alt="Hafiz Ramadhan, IT Development Team Lead. 8+ years of experience, 20,000+ Dukodu customers, a team of 6, 6 certifications." width="100%">
+    <img src="./assets/hero-light.svg" alt="Hafiz Ramadhan, IT Development Team Lead. 8+ years of experience, nearly 50,000 Dukodu customers, a team of 6, 6 certifications." width="100%">
   </picture></a>
 </div>
 
@@ -101,7 +101,7 @@
 
 | Project | What it does | My role | Built with |
 | :-- | :-- | :-- | :-- |
-| **[Dukodu](https://dukodu.id)**<br><sub>PT Trans Hybrid Communication</sub> | Runs a fiber-to-the-home internet business: plans, device activation and monitoring, invoices. 20,000+ customers. | Built most of the early system; now review pull requests for a team of 6 | CodeIgniter, MySQL |
+| **[Dukodu](https://dukodu.id)**<br><sub>PT Trans Hybrid Communication</sub> | Runs a fiber-to-the-home internet business: plans, device activation and monitoring, invoices. Nearly 50,000 customers. | Built most of the early system; now review pull requests for a team of 6 | CodeIgniter, MySQL |
 | **[Port Management System](https://inaportnet.adhigunaputera.id)**<br><sub>PT Insan Multi Kreasindo (freelance)</sub> | Handles vessel requests, work orders, and invoices, and sends validated data to INAPORTNET. | Project manager and sole developer | CodeIgniter, MySQL |
 | **SIDI DCMS**<br><sub>Internal system, in development</sub> | Manages data center visits, restricted zones, goods, and racks. | Sole developer | Next.js, Go, PostgreSQL |
 | **Auto Configuration Server**<br><sub>Internal system, in development</sub> | Manages modems and routers from 6 vendors over TR-069/CWMP. | Built the ACS server and vendor support | Vue.js, Go, MySQL |

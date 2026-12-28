@@ -55,7 +55,7 @@ def hero(t):
          text(0, 158, "and ports, while leading a team of developers.", t["ink2"], 18, 600),
          text(0, 188, "IT Development Team Lead · INET · Bogor, Indonesia", t["muted"], 13, mono=True),
          line(0, 212, 610, 212, t["rule"])]
-    for i, (n, l) in enumerate([("8+ yrs", "experience"), ("20,000+", "Dukodu customers"), ("6", "people on my team"), ("6", "certifications")]):
+    for i, (n, l) in enumerate([("8+ yrs", "experience"), ("~50,000", "Dukodu customers"), ("6", "people on my team"), ("6", "certifications")]):
         x = [0, 142, 320, 480][i]
         b += [text(x, 252, n, t["accent"] if i == 0 else t["ink"], 27, 800), text(x, 274, l, t["muted"], 12.5, mono=True)]
         if i:
@@ -140,7 +140,7 @@ def impact(t):
     b = heading(t, "IMPACT LEDGER", "INDUSTRY → SYSTEM → RESULT")
     left = [("Internet providers", "Trans Hybrid · INET"), ("Ports", "Adhi Guna Putera · Satya Amerta"), ("Data centers", "Sinergi Inti Data Indonesia")]
     mid = [("Dukodu", "FTTH operations"), ("Auto Config. Server", "TR-069 · in development"), ("Port Management", "INAPORTNET"), ("SIDI DCMS", "in development")]
-    right = [("20,000+ customers", "plans, devices, and invoices in one portal"), ("6 vendors, 1 server", "modems and routers managed centrally"),
+    right = [("Nearly 50,000 customers", "plans, devices, and invoices in one portal"), ("6 vendors, 1 server", "modems and routers managed centrally"),
              ("2 port companies", "validated data sent to INAPORTNET"), ("1 audit trail", "visits, goods, racks, and NOC approval")]
     ry = [100 + i * 74 for i in range(4)]
     ly = [ry[0] + 37, ry[2], ry[3]]
